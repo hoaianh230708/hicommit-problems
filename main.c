@@ -3,7 +3,7 @@
 int main() {
   int i, n, tich=1;
   scanf("%d", &n);
-  if(n=0)
+  if(n==0)
   {
     printf("%d", tich);
   }
