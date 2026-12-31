@@ -13,7 +13,7 @@ int main() {
       {
         tich=tich*i;
       }
-    printf("%d"; tich);
+    printf("%d", tich);
   }
   return 0;
 }
